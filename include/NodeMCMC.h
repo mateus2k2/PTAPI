@@ -223,7 +223,13 @@ bool NodeMCMC<S>::setBestSol(S sol_){
 	}
 	#endif
 
-	if (sol_.evalSol<bestSol.evalSol) {
+	if (sol_.evalSol < myBestSol) {
+		myBestSol = sol_.evalSol;
+		iterationsToBestSol = execAtual;
+		cout << "bestSol.evalSol: " << bestSol.evalSol << " IterationsToBestSol: " << iterationsToBestSol << " execMax: " << *execMax << endl;
+	}
+
+	if (sol_.evalSol < bestSol.evalSol) {
 		bestSol=sol_;
 		return true;
 	}

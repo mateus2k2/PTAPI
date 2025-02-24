@@ -12,11 +12,11 @@
 
 using namespace std;
 
-#ifdef GATILHO
+// #ifdef GATILHO
 int iterationsToBestSol = 0;
 int execAtual = 0; 
 int myBestSol = 9999999;
-#endif
+// #endif
 
 class Node{
 	//private:
